@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> The Monster</title>
+<style>
+	body{
+		background-color:bisque;
+		
+	}
+		p{background-color:plum;
+			font-size: 44px;
+			width:233px ;
+			font-family: cursive;
+			border-style:groove;
+			border-color:plum ;
+			border-radius: 12px;
+			color:rgb(132, 139, 241, 0.863)
+		}
+		.para{background-color:cadetblue;
+			width:114px;
+			padding-left:20px;
+			padding-right: 20px;
+			padding-top: 20px;
+			padding-bottom: 20px;
+			border-style: groove;
+			border-color: cadetblue;
+			border-radius: 9px;
+			display:inline-block;
+			margin-right:113px ;
+		}
+</style>
+</head>
+<body>
+	<center>
+<p>Monster</p>
+</center>
+<div class="para">
+A monster is any mythical or fictional creature that evokes fear, often portrayed as dangerous, grotesque, or a perversion of nature.
+</div>
+<div class="para">ff</div>
+
+</body>
+</html>
